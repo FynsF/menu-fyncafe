@@ -404,13 +404,13 @@ footer b{font-family:var(--serif);font-size:1.6rem;letter-spacing:.3em;color:var
 "use strict";
 const $=s=>document.querySelector(s);
 const MENU=[
- {id:"coffee-milk",name:"Milk Coffee",desc:"Espresso creamy dengan susu pilihan terbaik.",price:12000,image:"CIU K.png",cat:"coffee"},
+ {id:"coffee-milk",name:"Milk Coffee",desc:"Espresso creamy dengan susu pilihan terbaik.",price:13000,image:"CIU K.png",cat:"coffee"},
  {id:"americano",name:"Americano",desc:"Strong coffee untuk pecinta rasa autentik.",price:8000,image:"CIU A.png",cat:"coffee",best:1},
  {id:"lemongrass",name:"Lemongrass Tea",desc:"Aroma serai yang menyegarkan, cocok untuk hari panas.",price:7000,image:"serai.png",cat:"fresh"},
  {id:"milk-tea-cincau",name:"Grass Jelly Milk Tea",desc:"Teh susu dengan rasa cincau yang khas.",price:10000,image:"Teh Susu.png",cat:"tea"},
  {id:"coffee-cincau",name:"Grass Jelly Milk Coffee",desc:"Espresso creamy dengan susu pilihan dan cincau.",price:15000,image:"Kopi susu cincau.png",cat:"coffee",best:1},
  {id:"pink-doger",name:"Creamy Pink Grass Jelly",desc:"Sirup doger manis, susu lembut, dan cincau hitam kenyal.",price:10000,image:"doger.png",cat:"creamy",best:1},
- {id:"coffee-aren",name:"Aren Milk Coffee",desc:"Milk coffee creamy dengan gula aren asli.",price:13000,image:"aren.png",cat:"coffee",best:1}
+ {id:"coffee-aren",name:"Aren Milk Coffee",desc:"Milk coffee creamy dengan gula aren asli.",price:14000,image:"aren.png",cat:"coffee",best:1}
 ];
 const store={
  get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},
